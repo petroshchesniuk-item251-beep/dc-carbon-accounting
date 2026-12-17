@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Carbon DC engineering calculators for IT infrastructure energy, emissions, cooling, hardware lifecycle, and software carbon intensity.">
+  <title>Carbon DC · Infrastructure &amp; Energy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-shell topbar-inner">
+      <a class="brand" href="index.html" aria-label="Carbon DC home">
+        <span class="brand-mark">C·</span><span><span class="brand-name">Carbon DC</span><span class="brand-caption">Infrastructure &amp; energy</span></span>
+      </a>
+      <div class="top-actions"><span class="prototype-pill">Engineering toolkit · prototype</span></div>
+    </div>
+  </header>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">MEASURE · MODEL · REDUCE</span>
+          <h1>Make infrastructure<br><em>impact visible.</em></h1>
+          <p class="hero-copy">A practical set of engineering calculators for understanding data center energy, carbon, cooling efficiency, hardware lifecycles, and software intensity.</p>
+        </div>
+        <aside class="hero-note"><strong>Designed for real decisions</strong>Compare assumptions, surface the trade-offs, and take a transparent first pass at the carbon impact of your IT estate.</aside>
+      </div>
+    </section>
+    <section aria-labelledby="calculators-title">
+      <div class="section-heading"><h2 id="calculators-title">Calculation modules</h2><span>Five tools · one consistent methodology</span></div>
+      <div id="load-error" class="load-error" hidden role="alert"></div>
+      <div class="module-grid" id="module-cards"></div>
+    </section>
+    <div class="data-strip"><span class="strip-dot"></span><strong>Local reference data</strong><span id="data-summary">Loading datasets…</span></div>
+    <footer class="footer"><div class="footer-inner">
+      <span>Carbon DC · Thesis prototype for infrastructure sustainability analysis.</span>
+      <span>Indicative datasets are transparent planning assumptions, not verified product declarations.</span>
+    </div></footer>
+  </main>
+</body>
+</html>

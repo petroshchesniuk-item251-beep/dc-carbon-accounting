@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "title": "Indicative electricity grid emission factors",
+    "unit": "g CO2e/kWh",
+    "updated": "2026-10-29",
+    "methodology": "Illustrative prototype dataset. Values are rounded scenario inputs, not an official inventory or a substitute for supplier-specific contractual instruments. Ukraine reconstruction scenarios are modeled assumptions.",
+    "sources": [
+      {
+        "name": "Ember Yearly Electricity Data",
+        "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      },
+      {
+        "name": "Electricity Maps",
+        "url": "https://www.electricitymaps.com/"
+      },
+      {
+        "name": "GHG Protocol Scope 2 Guidance",
+        "url": "https://ghgprotocol.org/scope-2-guidance"
+      },
+      {
+        "name": "Ukraine National Greenhouse Gas Inventory",
+        "url": "https://unfccc.int/ghg-inventories-annex-i-parties/2024"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "ua-2020",
+      "country": "Ukraine",
+      "year": 2020,
+      "label": "Ukraine · 2020",
+      "locationBased": 323,
+      "marketBased": 305,
+      "uncertaintyPercent": 15,
+      "scenarioType": "historical",
+      "note": "Rounded indicative historical factor; market-based value is a modeled proxy."
+    },
+    {
+      "id": "ua-2021",
+      "country": "Ukraine",
+      "year": 2021,
+      "label": "Ukraine · 2021",
+      "locationBased": 332,
+      "marketBased": 314,
+      "uncertaintyPercent": 15,
+      "scenarioType": "historical",
+      "note": "Rounded indicative historical factor; market-based value is a modeled proxy."
+    },
+    {
+      "id": "ua-2022",
+      "country": "Ukraine",
+      "year": 2022,
+      "label": "Ukraine · 2022",
+      "locationBased": 271,
+      "marketBased": 257,
+      "uncertaintyPercent": 20,
+      "scenarioType": "historical",
+      "note": "Indicative factor; conflict-related generation and demand changes increase uncertainty."
+    },
+    {
+      "id": "ua-2023",
+      "country": "Ukraine",
+      "year": 2023,
+      "label": "Ukraine · 2023",
+      "locationBased": 289,
+      "marketBased": 274,
+      "uncertaintyPercent": 20,
+      "scenarioType": "historical",
+      "note": "Rounded indicative historical factor; market-based value is a modeled proxy."
+    },
+    {
+      "id": "ua-2024",
+      "country": "Ukraine",
+      "year": 2024,
+      "label": "Ukraine · 2024",
+      "locationBased": 301,
+      "marketBased": 286,
+      "uncertaintyPercent": 20,
+      "scenarioType": "historical",
+      "note": "Indicative recent-year value; verify against the latest published inventory."
+    },
+    {
+      "id": "ua-reconstruction-low",
+      "country": "Ukraine",
+      "year": 2030,
+      "label": "Ukraine · 2030 low-carbon reconstruction",
+      "locationBased": 190,
+      "marketBased": 120,
+      "uncertaintyPercent": 25,
+      "scenarioType": "reconstruction",
+      "note": "Modeled planning scenario; assumes accelerated low-carbon generation and grid recovery."
+    },
+    {
+      "id": "ua-reconstruction-central",
+      "country": "Ukraine",
+      "year": 2030,
+      "label": "Ukraine · 2030 central reconstruction",
+      "locationBased": 270,
+      "marketBased": 220,
+      "uncertaintyPercent": 25,
+      "scenarioType": "reconstruction",
+      "note": "Modeled planning scenario; assumes gradual grid recovery and a mixed generation portfolio."
+    },
+    {
+      "id": "ua-reconstruction-high",
+      "country": "Ukraine",
+      "year": 2030,
+      "label": "Ukraine · 2030 high-emissions reconstruction",
+      "locationBased": 360,
+      "marketBased": 330,
+      "uncertaintyPercent": 30,
+      "scenarioType": "reconstruction",
+      "note": "Modeled stress scenario; assumes slower recovery and greater fossil generation."
+    },
+    {
+      "id": "pl-2024",
+      "country": "Poland",
+      "year": 2024,
+      "label": "Poland · 2024",
+      "locationBased": 610,
+      "marketBased": 540,
+      "uncertaintyPercent": 15,
+      "scenarioType": "historical",
+      "note": "Rounded indicative prototype value."
+    },
+    {
+      "id": "de-2024",
+      "country": "Germany",
+      "year": 2024,
+      "label": "Germany · 2024",
+      "locationBased": 350,
+      "marketBased": 300,
+      "uncertaintyPercent": 15,
+      "scenarioType": "historical",
+      "note": "Rounded indicative prototype value."
+    },
+    {
+      "id": "fr-2024",
+      "country": "France",
+      "year": 2024,
+      "label": "France · 2024",
+      "locationBased": 55,
+      "marketBased": 45,
+      "uncertaintyPercent": 15,
+      "scenarioType": "historical",
+      "note": "Rounded indicative prototype value."
+    }
+  ]
+}

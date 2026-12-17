@@ -1,0 +1,44 @@
+{
+  "modules": [
+    {
+      "id": "1",
+      "title": "Power load & workload profile",
+      "eyebrow": "01 / ENERGY MODEL",
+      "description": "Estimate server power and energy from a representative workload profile.",
+      "accent": "indigo",
+      "standard": "POWER + ENERGY"
+    },
+    {
+      "id": "2",
+      "title": "Dynamic carbon estimator",
+      "eyebrow": "02 / SCOPE 2",
+      "description": "Translate monthly IT energy into location-based or market-based emissions.",
+      "accent": "emerald",
+      "standard": "GHG PROTOCOL"
+    },
+    {
+      "id": "3",
+      "title": "Efficiency & cooling optimizer",
+      "eyebrow": "03 / PUE + ASHRAE",
+      "description": "Assess facility efficiency and explore a bounded cooling setpoint adjustment.",
+      "accent": "amber",
+      "standard": "ASHRAE TC 9.9"
+    },
+    {
+      "id": "4",
+      "title": "Hardware replacement balance",
+      "eyebrow": "04 / EMBODIED CARBON",
+      "description": "Compare operational savings with the upfront footprint of replacement hardware.",
+      "accent": "rose",
+      "standard": "LIFECYCLE"
+    },
+    {
+      "id": "5",
+      "title": "Software carbon intensity",
+      "eyebrow": "05 / SCI",
+      "description": "Estimate carbon per service request and compare practical optimization measures.",
+      "accent": "violet",
+      "standard": "GSF SCI"
+    }
+  ]
+}

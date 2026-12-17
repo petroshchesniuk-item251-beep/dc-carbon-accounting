@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "title": "Illustrative server power and performance profiles",
+    "powerUnit": "W",
+    "performanceUnit": "ssj_ops",
+    "workloadCurve": "Calibrated against Fan-Barroso power law (exponent 1.4) and representative SPECpower_ssj2008 profiles; illustrative planning values, not direct vendor declarations.",
+    "sources": [
+      {
+        "name": "SPECpower_ssj2008 Benchmark Results",
+        "url": "https://www.spec.org/power_ssj2008/"
+      },
+      {
+        "name": "ENERGY STAR Data Center Storage and Servers",
+        "url": "https://www.energystar.gov/products/data_center_equipment"
+      },
+      {
+        "name": "Fan, Weber, Barroso (2007) — Power Provisioning for a Warehouse-Sized Computer",
+        "url": "https://dl.acm.org/doi/10.1145/1250662.1250665"
+      }
+    ]
+  },
+  "workloadPresets": [
+    {
+      "id": "azure",
+      "label": "Azure public traces · representative",
+      "averageUtilization": 0.35,
+      "description": "Illustrative average based on public cloud trace characteristics; not a replay of a specific trace."
+    },
+    {
+      "id": "google",
+      "label": "Google cluster traces · representative",
+      "averageUtilization": 0.55,
+      "description": "Illustrative average based on public cluster trace characteristics; not a replay of a specific trace."
+    },
+    {
+      "id": "manual",
+      "label": "Manual utilization",
+      "averageUtilization": 0.5,
+      "description": "Set a fixed CPU utilization for a first-order estimate."
+    }
+  ],
+  "servers": [
+    {
+      "id": "legacy-1u",
+      "model": "Legacy 1U rack server",
+      "manufacturer": "Representative legacy dual-socket profile",
+      "idlePowerW": 150,
+      "maxPowerW": 420,
+      "maxSsjOps": 1800000,
+      "workloadCurveW": {
+        "0": 150, "10": 193, "20": 230, "30": 262, "40": 291,
+        "50": 318, "60": 342, "70": 364, "80": 385, "90": 403, "100": 420
+      },
+      "sourceNote": "Illustrative profile calibrated to legacy dual-socket 1U servers (SPECpower_ssj2008 class)."
+    },
+    {
+      "id": "mid-2u",
+      "model": "Mid-generation 2U server",
+      "manufacturer": "Representative mid-generation profile",
+      "idlePowerW": 190,
+      "maxPowerW": 560,
+      "maxSsjOps": 3200000,
+      "workloadCurveW": {
+        "0": 190, "10": 249, "20": 299, "30": 343, "40": 383,
+        "50": 420, "60": 453, "70": 484, "80": 511, "90": 537, "100": 560
+      },
+      "sourceNote": "Illustrative profile for a general-purpose dual-socket 2U server."
+    },
+    {
+      "id": "efficient-1u",
+      "model": "Current-generation efficient 1U server",
+      "manufacturer": "Representative current profile",
+      "idlePowerW": 105,
+      "maxPowerW": 330,
+      "maxSsjOps": 4500000,
+      "workloadCurveW": {
+        "0": 105, "10": 141, "20": 172, "30": 199, "40": 223,
+        "50": 245, "60": 265, "70": 283, "80": 300, "90": 316, "100": 330
+      },
+      "sourceNote": "Illustrative profile for a current-generation energy-efficient 1U server."
+    },
+    {
+      "id": "gpu-node",
+      "model": "GPU compute node",
+      "manufacturer": "Representative accelerator profile",
+      "idlePowerW": 420,
+      "maxPowerW": 1800,
+      "maxSsjOps": 9000000,
+      "workloadCurveW": {
+        "0": 420, "10": 641, "20": 826, "30": 991, "40": 1141,
+        "50": 1277, "60": 1403, "70": 1518, "80": 1622, "90": 1716, "100": 1800
+      },
+      "sourceNote": "Illustrative GPU node profile; accelerator utilization can differ from CPU utilization."
+    }
+  ]
+}

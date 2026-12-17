@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>PUE and cooling optimizer · Carbon DC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body data-module="3">
+  <header class="topbar"><div class="page-shell topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">C·</span><span><span class="brand-name">Carbon DC</span><span class="brand-caption">Infrastructure &amp; energy</span></span></a>
+    <div class="top-actions"><span class="prototype-pill">Engineering toolkit</span><a class="back-link" href="index.html">← Back to Hub</a></div>
+  </div></header>
+  <main class="page-shell">
+    <section class="module-hero"><span id="module-eyebrow" class="eyebrow"></span><h1 id="module-title"></h1><p id="module-description"></p></section>
+    <div id="load-error" class="load-error" hidden role="alert"></div>
+    <div class="module-layout">
+      <section class="panel input-panel"><div class="panel-heading"><h2>Input parameters</h2><span>Scenario setup</span></div>
+        <form id="module-form" novalidate></form><div id="form-error" class="form-error" hidden role="alert"></div>
+      </section>
+      <section class="panel result-panel"><div class="result-head"><h2>Calculation results</h2><span id="result-status" class="status-badge status-neutral">AWAITING INPUT</span></div>
+        <div id="result-placeholder" class="result-placeholder"><div><div class="placeholder-icon">↗</div><strong>Ready when you are</strong><p>Set your parameters and calculate to reveal the energy and carbon story behind this scenario.</p></div></div>
+        <div id="report-content" hidden>
+          <div class="report-title-row"><span>CARBON DC · TECHNICAL ESTIMATE</span><strong id="report-module-title"></strong><small id="report-generated-at"></small></div>
+          <div class="metric-grid" id="result-metrics"></div>
+          <div class="chart-area" hidden><canvas id="result-chart" aria-label="Calculation results chart"></canvas></div>
+          <section class="result-subsection"><div class="subsection-heading"><h3>Calculation specification</h3><span>Transparent assumptions</span></div><div id="result-specs"></div></section>
+          <section class="result-subsection"><div class="subsection-heading"><h3>Recommendations</h3><span>Next steps</span></div><div id="result-recommendations"></div></section>
+          <div class="report-actions"><button type="button" class="button button-secondary" id="download-report">Download PDF report <span aria-hidden="true">↓</span></button></div>
+        </div>
+      </section>
+    </div>
+    <footer class="footer"><div class="footer-inner"><span>Model outputs are indicative; validate inputs with measured operational data.</span><a class="back-link" href="index.html">Return to calculator hub →</a></div></footer>
+  </main>
+</body>
+</html>

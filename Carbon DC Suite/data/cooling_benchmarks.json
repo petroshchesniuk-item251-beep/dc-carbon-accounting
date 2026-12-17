@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "title": "Cooling and data-center efficiency assumptions",
+    "methodology": "Recommended dry-bulb inlet range is 18–27 °C across ASHRAE air-cooled classes A1–A4; class-specific expanded envelopes represent allowable operating limits (ASHRAE TC 9.9, 5th Ed.). Cooling share of non-IT overhead (0.75) separates HVAC load from UPS and power distribution losses.",
+    "sources": [
+      {
+        "name": "ASHRAE TC 9.9 Thermal Guidelines for Data Processing Environments (5th Ed.)",
+        "url": "https://www.ashrae.org/technical-resources/bookstore/datacom-series"
+      },
+      {
+        "name": "Lawrence Berkeley National Laboratory (LBNL) Data Center Energy Resources",
+        "url": "https://datacenters.lbl.gov/"
+      }
+    ]
+  },
+  "baselinePue": {
+    "efficient": 1.2,
+    "typical": 1.6,
+    "legacy": 2.0
+  },
+  "ashraeClasses": [
+    {
+      "id": "A1",
+      "label": "A1 · Enterprise",
+      "recommendedMinC": 18,
+      "recommendedMaxC": 27,
+      "allowableMinC": 15,
+      "allowableMaxC": 32
+    },
+    {
+      "id": "A2",
+      "label": "A2 · Volume server",
+      "recommendedMinC": 18,
+      "recommendedMaxC": 27,
+      "allowableMinC": 10,
+      "allowableMaxC": 35
+    },
+    {
+      "id": "A3",
+      "label": "A3 · Expanded environment",
+      "recommendedMinC": 18,
+      "recommendedMaxC": 27,
+      "allowableMinC": 5,
+      "allowableMaxC": 40
+    },
+    {
+      "id": "A4",
+      "label": "A4 · Extended environment",
+      "recommendedMinC": 18,
+      "recommendedMaxC": 27,
+      "allowableMinC": 5,
+      "allowableMaxC": 45
+    }
+  ],
+  "coolingShareOfOverhead": 0.75,
+  "coolingReductionPerDegree": 0.03,
+  "defaultHoursPerDay": 24,
+  "defaultDaysPerMonth": 30
+}

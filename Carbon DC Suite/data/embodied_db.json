@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "title": "Illustrative embodied-carbon profiles",
+    "unit": "kg CO2e per unit",
+    "methodology": "Planning estimates for prototype calculations, not product-specific environmental product declarations. Manufacturing and transport are separated; end-of-life and use-phase impacts are excluded.",
+    "sources": [
+      {
+        "name": "Boavizta API",
+        "url": "https://api.boavizta.org/"
+      },
+      {
+        "name": "Dell Product Carbon Footprints",
+        "url": "https://www.dell.com/en-us/dt/corporate/social-impact/advancing-sustainability/sustainable-products-and-services/product-carbon-footprints.htm"
+      },
+      {
+        "name": "Lenovo Product Carbon Footprint",
+        "url": "https://www.lenovo.com/us/en/carbonneutral/"
+      }
+    ]
+  },
+  "hardware": [
+    {
+      "id": "legacy-1u",
+      "model": "Legacy 1U rack server",
+      "manufacturingKgCO2e": 520,
+      "transportKgCO2e": 35,
+      "totalKgCO2e": 555,
+      "expectedLifespanYears": 5,
+      "weightKg": 18,
+      "estimateType": "representative estimate"
+    },
+    {
+      "id": "mid-2u",
+      "model": "Mid-generation 2U server",
+      "manufacturingKgCO2e": 690,
+      "transportKgCO2e": 45,
+      "totalKgCO2e": 735,
+      "expectedLifespanYears": 5,
+      "weightKg": 28,
+      "estimateType": "representative estimate"
+    },
+    {
+      "id": "efficient-1u",
+      "model": "Current-generation efficient 1U server",
+      "manufacturingKgCO2e": 610,
+      "transportKgCO2e": 40,
+      "totalKgCO2e": 650,
+      "expectedLifespanYears": 6,
+      "weightKg": 20,
+      "estimateType": "representative estimate"
+    },
+    {
+      "id": "gpu-node",
+      "model": "GPU compute node",
+      "manufacturingKgCO2e": 1450,
+      "transportKgCO2e": 90,
+      "totalKgCO2e": 1540,
+      "expectedLifespanYears": 5,
+      "weightKg": 42,
+      "estimateType": "representative estimate"
+    }
+  ]
+}
